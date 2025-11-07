@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchackBackend", "SchackBackend\SchackBackend.csproj", "{12CCD350-D93D-4413-B9CA-8725F0A86394}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Engines", "Engines", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		Engines\stockfish.exe = Engines\stockfish.exe
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject", "TestProject\TestProject.csproj", "{4EFF985B-616B-4FAA-AFF1-9D55181AACF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12CCD350-D93D-4413-B9CA-8725F0A86394}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12CCD350-D93D-4413-B9CA-8725F0A86394}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12CCD350-D93D-4413-B9CA-8725F0A86394}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12CCD350-D93D-4413-B9CA-8725F0A86394}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EFF985B-616B-4FAA-AFF1-9D55181AACF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EFF985B-616B-4FAA-AFF1-9D55181AACF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EFF985B-616B-4FAA-AFF1-9D55181AACF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EFF985B-616B-4FAA-AFF1-9D55181AACF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3103418-6058-4048-B141-C5153CFBF9AF}
+	EndGlobalSection
+EndGlobal

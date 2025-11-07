@@ -1,0 +1,6 @@
+@SchackBackend_HostAddress = http://localhost:5234
+
+GET {{SchackBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
